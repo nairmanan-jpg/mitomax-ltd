@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>MITOMAX LTD</title>
+
+    <style>
+        body {
+            background: #080808;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+        }
+
+        header {
+            padding: 80px 20px;
+            background: linear-gradient(
+                135deg, #111, #4d0000
+            );
+        }
+
+        h1 {
+            color: #ff3030;
+            font-size: 48px;
+        }
+
+        .tagline {
+            font-size: 22px;
+            font-style: italic;
+        }
+
+        section {
+            padding: 40px 20px;
+        }
+
+        button {
+            background: red;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #ff5555;
+        }
+
+        footer {
+            padding: 20px;
+            background: #151515;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>MITOMAX LTD</h1>
+        <p class="tagline">
+            Fuel Your Racing Spirit.
+        </p>
+
+        <button onclick="explore()">
+            Explore Our Games
+        </button>
+    </header>
+
+    <section id="games">
+        <h2>🏎️ Our Games</h2>
+        <p>
+            Exciting racing games are
+            coming in the future!
+        </p>
+    </section>
+
+    <section>
+        <h2>🎮 About MITOMAX</h2>
+        <p>
+            MITOMAX is an aspiring gaming studio
+            dedicated to creating exciting
+            racing experiences.
+        </p>
+    </section>
+
+    <footer>
+        <p>MITOMAX LTD | Fuel Your Racing Spirit.</p>
+    </footer>
+
+    <script>
+        function explore() {
+            document.getElementById("games")
+                .scrollIntoView({
+                    behavior: "smooth"
+                });
+        }
+    </script>
+
+</body>
+</html>
